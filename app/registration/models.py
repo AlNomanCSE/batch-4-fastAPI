@@ -20,5 +20,5 @@ class Registration(Base):
         DateTime(timezone=True), default=utc_now
     )
     updated_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), default=utc_now
+        DateTime(timezone=True), default=utc_now, onupdate=utc_now
     )
